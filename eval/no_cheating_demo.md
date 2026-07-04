@@ -43,6 +43,8 @@ Null-model contrasts: clustering 0.05 vs ER 0.06 (0.7x) and configuration model 
 ```
 Answer: this is a random regular graph. 
 
+*One example and one query are shown above; the [full verbatim prompt](no_cheating_prompt.md) has all 30 labeled examples and 50 queries.*
+
 ## Results (chance = 0.10)
 
 | method | accuracy |
