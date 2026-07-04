@@ -11,7 +11,7 @@ The LLM performs in-context learning (ICL).  We assign generic class labels and
 provide 3 labeled examples per class, using the plain text descriptions. 
 Then we ask the LLM to classify 50 new graphs.
 
-As a baseline, we train logistic regression using the NetworkX statistics.
+As a baseline, we train multi class logistic regression using the NetworkX statistics on the 30 samples and achieve 100% accuracy.
 
 ## An example
 
@@ -48,7 +48,7 @@ Answer: this is a random regular graph.
 | method | accuracy |
 |---|---|
 | chance | 0.10 |
-| **LLM on NetworkX** — anonymized labels, in-context, **zero training** | **0.98** (49/50) |
+| **LLM on NetworkX** using anonymized labels, in-context learning | **0.98** (49/50) |
 | logistic regression on NetworkX | 1.00 |
 
 ## A deeper look at how the LLM reasoned
@@ -68,15 +68,3 @@ The LLM is given only the arbitrary letters `A`–`J` — it is **never told whi
 | I | small-world / WS | Near-regular degree ~6, high clustering ~0.45, connected, Watts–Strogatz small-world |
 | J | geometric / RGG | Disconnected (multiple components) clustered communities, strong positive assortativity, long paths, tiny algebraic connectivity |
 
-The only family it doesn't name outright is **J** (random-geometric), which it describes as "disconnected clustered communities" — yet it still classifies every J query correctly. It doesn't need the textbook *name*; the structural signature is enough.
-
-## The logic, in one line
-
-Synthetic ⟹ no answer to recall. Anonymized + reshuffled labels ⟹ no name to exploit. Ten classes ⟹ not "three famous names." So **0.98 vs chance 0.10 can only come from reading the verbalized structure and learning the mapping from the examples** — genuine in-context reasoning, nearly matching the non-LLM ceiling (1.00), from prose alone.
-
-## Honest caveats
-
-- **Single seed.** The result is clean (its single error is on the one genuinely confusable pair — BA vs Holme–Kim), but multi-seed before any publication claim.
-- **logreg = 1.00** means these families are easily separable, so the point is **not** "LLM beats logreg" — logreg is the *ceiling*. The point is that the LLM **matches** that ceiling through **anonymized** labels, which is what proves it's reading structure rather than reciting names.
-
-*Reproduce: `eval/anon_multiclass.py`; prompt, model answers, and the verbatim signatures in `bench_out/anon_multiclass/` (`prompt.txt`, `manifest.json`, `llm_signatures.txt`).*
