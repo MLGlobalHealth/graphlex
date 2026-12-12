@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_AIDS_s11",
+  "identical_to_committed": false,
+  "chars": 165053,
+  "secs": 193,
+  "lr": 1.0,
+  "lr_comp": 0.9166666666666667
+ },
+ {
+  "id": "p3_AIDS_s22",
+  "identical_to_committed": false,
+  "chars": 157291,
+  "secs": 109,
+  "lr": 0.953125,
+  "lr_comp": 0.9375
+ },
+ {
+  "id": "p3_AIDS_s33",
+  "identical_to_committed": false,
+  "chars": 139824,
+  "secs": 104,
+  "lr": 0.7759856630824373,
+  "lr_comp": 0.7598566308243728
+ },
+ {
+  "id": "p3_AIDS_s44",
+  "identical_to_committed": null,
+  "chars": 142228,
+  "secs": 60,
+  "lr": 0.9019607843137255,
+  "lr_comp": 0.9019607843137255
+ },
+ {
+  "id": "p3_AIDS_s55",
+  "identical_to_committed": null,
+  "chars": 139074,
+  "secs": 65,
+  "lr": 0.984375,
+  "lr_comp": 0.9375
+ },
+ {
+  "id": "p3_AIDS_s66",
+  "identical_to_committed": null,
+  "chars": 142447,
+  "secs": 42,
+  "lr": 0.9848484848484849,
+  "lr_comp": 0.9545454545454546
+ },
+ {
+  "id": "p3_AIDS_s77",
+  "identical_to_committed": null,
+  "chars": 153348,
+  "secs": 72,
+  "lr": 0.8709677419354839,
+  "lr_comp": 0.8870967741935484
+ },
+ {
+  "id": "p3_AIDS_s88",
+  "identical_to_committed": null,
+  "chars": 158444,
+  "secs": 60,
+  "lr": 1.0,
+  "lr_comp": 1.0
+ }
+]

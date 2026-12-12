@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_MUTAG_s11",
+  "identical_to_committed": false,
+  "chars": 152156,
+  "secs": 180,
+  "lr": 0.8166666666666667,
+  "lr_comp": 0.7833333333333333
+ },
+ {
+  "id": "p3_MUTAG_s22",
+  "identical_to_committed": false,
+  "chars": 147551,
+  "secs": 56,
+  "lr": 0.7749360613810742,
+  "lr_comp": 0.8682864450127876
+ },
+ {
+  "id": "p3_MUTAG_s33",
+  "identical_to_committed": false,
+  "chars": 150104,
+  "secs": 36,
+  "lr": 0.7535612535612535,
+  "lr_comp": 0.6965811965811965
+ },
+ {
+  "id": "p3_MUTAG_s44",
+  "identical_to_committed": null,
+  "chars": 149791,
+  "secs": 32,
+  "lr": 0.8510971786833856,
+  "lr_comp": 0.8510971786833856
+ },
+ {
+  "id": "p3_MUTAG_s55",
+  "identical_to_committed": null,
+  "chars": 156129,
+  "secs": 47,
+  "lr": 0.7559523809523809,
+  "lr_comp": 0.7142857142857143
+ },
+ {
+  "id": "p3_MUTAG_s66",
+  "identical_to_committed": null,
+  "chars": 151102,
+  "secs": 36,
+  "lr": 0.65625,
+  "lr_comp": 0.6770833333333333
+ },
+ {
+  "id": "p3_MUTAG_s77",
+  "identical_to_committed": null,
+  "chars": 154336,
+  "secs": 44,
+  "lr": 0.7688172043010753,
+  "lr_comp": 0.7688172043010753
+ },
+ {
+  "id": "p3_MUTAG_s88",
+  "identical_to_committed": null,
+  "chars": 150973,
+  "secs": 36,
+  "lr": 0.8400000000000001,
+  "lr_comp": 0.8733333333333333
+ }
+]

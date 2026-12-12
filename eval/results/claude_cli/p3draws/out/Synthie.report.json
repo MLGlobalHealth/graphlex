@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_Synthie_s11",
+  "identical_to_committed": true,
+  "chars": 54723,
+  "secs": 107,
+  "lr": 0.38452380952380955,
+  "lr_comp": 0.38452380952380955
+ },
+ {
+  "id": "p3_Synthie_s22",
+  "identical_to_committed": true,
+  "chars": 54728,
+  "secs": 129,
+  "lr": 0.5252525252525253,
+  "lr_comp": 0.5252525252525253
+ },
+ {
+  "id": "p3_Synthie_s33",
+  "identical_to_committed": true,
+  "chars": 54742,
+  "secs": 111,
+  "lr": 0.4355769230769231,
+  "lr_comp": 0.4355769230769231
+ },
+ {
+  "id": "p3_Synthie_s44",
+  "identical_to_committed": null,
+  "chars": 54721,
+  "secs": 86,
+  "lr": 0.4671162171162171,
+  "lr_comp": 0.4671162171162171
+ },
+ {
+  "id": "p3_Synthie_s55",
+  "identical_to_committed": null,
+  "chars": 54715,
+  "secs": 82,
+  "lr": 0.48998917748917753,
+  "lr_comp": 0.48998917748917753
+ },
+ {
+  "id": "p3_Synthie_s66",
+  "identical_to_committed": null,
+  "chars": 54731,
+  "secs": 64,
+  "lr": 0.32929292929292925,
+  "lr_comp": 0.32929292929292925
+ },
+ {
+  "id": "p3_Synthie_s77",
+  "identical_to_committed": null,
+  "chars": 54727,
+  "secs": 78,
+  "lr": 0.5311355311355311,
+  "lr_comp": 0.5311355311355311
+ },
+ {
+  "id": "p3_Synthie_s88",
+  "identical_to_committed": null,
+  "chars": 54728,
+  "secs": 80,
+  "lr": 0.4747474747474747,
+  "lr_comp": 0.4747474747474747
+ }
+]

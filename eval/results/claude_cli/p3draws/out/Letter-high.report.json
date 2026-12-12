@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_Letter-high_s11",
+  "identical_to_committed": false,
+  "chars": 90261,
+  "secs": 123,
+  "lr": 0.2833333333333333,
+  "lr_comp": 0.2833333333333333
+ },
+ {
+  "id": "p3_Letter-high_s22",
+  "identical_to_committed": false,
+  "chars": 90267,
+  "secs": 96,
+  "lr": 0.17777777777777776,
+  "lr_comp": 0.17777777777777776
+ },
+ {
+  "id": "p3_Letter-high_s33",
+  "identical_to_committed": false,
+  "chars": 90284,
+  "secs": 31,
+  "lr": 0.30357142857142855,
+  "lr_comp": 0.30357142857142855
+ },
+ {
+  "id": "p3_Letter-high_s44",
+  "identical_to_committed": null,
+  "chars": 90266,
+  "secs": 94,
+  "lr": 0.3392857142857143,
+  "lr_comp": 0.3392857142857143
+ },
+ {
+  "id": "p3_Letter-high_s55",
+  "identical_to_committed": null,
+  "chars": 90281,
+  "secs": 52,
+  "lr": 0.16984126984126982,
+  "lr_comp": 0.16984126984126982
+ },
+ {
+  "id": "p3_Letter-high_s66",
+  "identical_to_committed": null,
+  "chars": 90288,
+  "secs": 71,
+  "lr": 0.25641025641025644,
+  "lr_comp": 0.25641025641025644
+ },
+ {
+  "id": "p3_Letter-high_s77",
+  "identical_to_committed": null,
+  "chars": 90267,
+  "secs": 145,
+  "lr": 0.22261904761904763,
+  "lr_comp": 0.22261904761904763
+ },
+ {
+  "id": "p3_Letter-high_s88",
+  "identical_to_committed": null,
+  "chars": 90296,
+  "secs": 96,
+  "lr": 0.32976190476190476,
+  "lr_comp": 0.32976190476190476
+ }
+]

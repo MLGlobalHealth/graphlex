@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_COLLAB_s11",
+  "identical_to_committed": true,
+  "chars": 50651,
+  "secs": 144,
+  "lr": 0.6527777777777778,
+  "lr_comp": 0.6527777777777778
+ },
+ {
+  "id": "p3_COLLAB_s22",
+  "identical_to_committed": true,
+  "chars": 50745,
+  "secs": 248,
+  "lr": 0.48015873015873006,
+  "lr_comp": 0.48015873015873006
+ },
+ {
+  "id": "p3_COLLAB_s33",
+  "identical_to_committed": true,
+  "chars": 50642,
+  "secs": 258,
+  "lr": 0.4965811965811966,
+  "lr_comp": 0.4965811965811966
+ },
+ {
+  "id": "p3_COLLAB_s44",
+  "identical_to_committed": null,
+  "chars": 50649,
+  "secs": 117,
+  "lr": 0.585419411506368,
+  "lr_comp": 0.585419411506368
+ },
+ {
+  "id": "p3_COLLAB_s55",
+  "identical_to_committed": null,
+  "chars": 50686,
+  "secs": 69,
+  "lr": 0.5906084656084656,
+  "lr_comp": 0.5906084656084656
+ },
+ {
+  "id": "p3_COLLAB_s66",
+  "identical_to_committed": null,
+  "chars": 50685,
+  "secs": 57,
+  "lr": 0.5230952380952382,
+  "lr_comp": 0.5230952380952382
+ },
+ {
+  "id": "p3_COLLAB_s77",
+  "identical_to_committed": null,
+  "chars": 50649,
+  "secs": 218,
+  "lr": 0.6666666666666666,
+  "lr_comp": 0.6666666666666666
+ },
+ {
+  "id": "p3_COLLAB_s88",
+  "identical_to_committed": null,
+  "chars": 50655,
+  "secs": 260,
+  "lr": 0.7310541310541311,
+  "lr_comp": 0.7310541310541311
+ }
+]

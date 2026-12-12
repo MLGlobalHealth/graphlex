@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_PTC_MR_s11",
+  "identical_to_committed": false,
+  "chars": 133697,
+  "secs": 280,
+  "lr": 0.42500000000000004,
+  "lr_comp": 0.45
+ },
+ {
+  "id": "p3_PTC_MR_s22",
+  "identical_to_committed": false,
+  "chars": 132864,
+  "secs": 76,
+  "lr": 0.6,
+  "lr_comp": 0.525
+ },
+ {
+  "id": "p3_PTC_MR_s33",
+  "identical_to_committed": false,
+  "chars": 141879,
+  "secs": 37,
+  "lr": 0.5703324808184144,
+  "lr_comp": 0.6355498721227621
+ },
+ {
+  "id": "p3_PTC_MR_s44",
+  "identical_to_committed": null,
+  "chars": 132229,
+  "secs": 94,
+  "lr": 0.6843434343434344,
+  "lr_comp": 0.6843434343434344
+ },
+ {
+  "id": "p3_PTC_MR_s55",
+  "identical_to_committed": null,
+  "chars": 140894,
+  "secs": 43,
+  "lr": 0.5252525252525253,
+  "lr_comp": 0.547979797979798
+ },
+ {
+  "id": "p3_PTC_MR_s66",
+  "identical_to_committed": null,
+  "chars": 150718,
+  "secs": 60,
+  "lr": 0.525,
+  "lr_comp": 0.575
+ },
+ {
+  "id": "p3_PTC_MR_s77",
+  "identical_to_committed": null,
+  "chars": 129811,
+  "secs": 41,
+  "lr": 0.26666666666666666,
+  "lr_comp": 0.30666666666666664
+ },
+ {
+  "id": "p3_PTC_MR_s88",
+  "identical_to_committed": null,
+  "chars": 130730,
+  "secs": 129,
+  "lr": 0.3721804511278195,
+  "lr_comp": 0.40100250626566414
+ }
+]

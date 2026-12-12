@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_DHFR_s11",
+  "identical_to_committed": true,
+  "chars": 45411,
+  "secs": 148,
+  "lr": 0.5357142857142857,
+  "lr_comp": 0.5357142857142857
+ },
+ {
+  "id": "p3_DHFR_s22",
+  "identical_to_committed": true,
+  "chars": 45410,
+  "secs": 63,
+  "lr": 0.56,
+  "lr_comp": 0.56
+ },
+ {
+  "id": "p3_DHFR_s33",
+  "identical_to_committed": true,
+  "chars": 45414,
+  "secs": 199,
+  "lr": 0.6666666666666666,
+  "lr_comp": 0.6666666666666666
+ },
+ {
+  "id": "p3_DHFR_s44",
+  "identical_to_committed": null,
+  "chars": 45412,
+  "secs": 243,
+  "lr": 0.4107142857142857,
+  "lr_comp": 0.4107142857142857
+ },
+ {
+  "id": "p3_DHFR_s55",
+  "identical_to_committed": null,
+  "chars": 45405,
+  "secs": 239,
+  "lr": 0.5255754475703325,
+  "lr_comp": 0.5255754475703325
+ },
+ {
+  "id": "p3_DHFR_s66",
+  "identical_to_committed": null,
+  "chars": 45411,
+  "secs": 231,
+  "lr": 0.4849624060150376,
+  "lr_comp": 0.4849624060150376
+ },
+ {
+  "id": "p3_DHFR_s77",
+  "identical_to_committed": null,
+  "chars": 45412,
+  "secs": 121,
+  "lr": 0.7305764411027569,
+  "lr_comp": 0.7305764411027569
+ },
+ {
+  "id": "p3_DHFR_s88",
+  "identical_to_committed": null,
+  "chars": 45414,
+  "secs": 176,
+  "lr": 0.6439393939393939,
+  "lr_comp": 0.6439393939393939
+ }
+]

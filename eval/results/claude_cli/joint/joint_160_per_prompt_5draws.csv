@@ -1,0 +1,181 @@
+seed,prompt,networks,method,balanced_accuracy,n_queries
+11,orig,A,Opus 4.8,0.55,40
+11,orig,A,logreg,0.6,40
+11,orig,A,nbrvote,0.575,40
+11,orig,B,Opus 4.8,0.85,40
+11,orig,B,logreg,0.825,40
+11,orig,B,nbrvote,0.7,40
+11,orig,AB,Opus 4.8,0.85,40
+11,orig,AB,logreg,0.8,40
+11,orig,AB,nbrvote,0.75,40
+11,c0,A,Opus 4.8,0.725,40
+11,c0,A,logreg,0.75,40
+11,c0,A,nbrvote,0.675,40
+11,c0,B,Opus 4.8,0.65,40
+11,c0,B,logreg,0.7,40
+11,c0,B,nbrvote,0.625,40
+11,c0,AB,Opus 4.8,0.75,40
+11,c0,AB,logreg,0.725,40
+11,c0,AB,nbrvote,0.725,40
+11,c1,A,Opus 4.8,0.525,40
+11,c1,A,logreg,0.575,40
+11,c1,A,nbrvote,0.5,40
+11,c1,B,Opus 4.8,0.825,40
+11,c1,B,logreg,0.675,40
+11,c1,B,nbrvote,0.775,40
+11,c1,AB,Opus 4.8,0.875,40
+11,c1,AB,logreg,0.675,40
+11,c1,AB,nbrvote,0.8,40
+11,c2,A,Opus 4.8,0.825,40
+11,c2,A,logreg,0.7,40
+11,c2,A,nbrvote,0.725,40
+11,c2,B,Opus 4.8,0.9,40
+11,c2,B,logreg,0.775,40
+11,c2,B,nbrvote,0.825,40
+11,c2,AB,Opus 4.8,0.925,40
+11,c2,AB,logreg,0.775,40
+11,c2,AB,nbrvote,0.9,40
+22,orig,A,Opus 4.8,0.625,40
+22,orig,A,logreg,0.625,40
+22,orig,A,nbrvote,0.65,40
+22,orig,B,Opus 4.8,0.775,40
+22,orig,B,logreg,0.775,40
+22,orig,B,nbrvote,0.8,40
+22,orig,AB,Opus 4.8,0.775,40
+22,orig,AB,logreg,0.75,40
+22,orig,AB,nbrvote,0.8500000000000001,40
+22,c0,A,Opus 4.8,0.625,40
+22,c0,A,logreg,0.5,40
+22,c0,A,nbrvote,0.65,40
+22,c0,B,Opus 4.8,0.75,40
+22,c0,B,logreg,0.825,40
+22,c0,B,nbrvote,0.7,40
+22,c0,AB,Opus 4.8,0.875,40
+22,c0,AB,logreg,0.775,40
+22,c0,AB,nbrvote,0.75,40
+22,c1,A,Opus 4.8,0.55,40
+22,c1,A,logreg,0.4,40
+22,c1,A,nbrvote,0.55,40
+22,c1,B,Opus 4.8,0.8500000000000001,40
+22,c1,B,logreg,0.825,40
+22,c1,B,nbrvote,0.875,40
+22,c1,AB,Opus 4.8,0.8500000000000001,40
+22,c1,AB,logreg,0.7,40
+22,c1,AB,nbrvote,0.75,40
+22,c2,A,Opus 4.8,0.65,40
+22,c2,A,logreg,0.525,40
+22,c2,A,nbrvote,0.65,40
+22,c2,B,Opus 4.8,0.85,40
+22,c2,B,logreg,0.75,40
+22,c2,B,nbrvote,0.85,40
+22,c2,AB,Opus 4.8,0.95,40
+22,c2,AB,logreg,0.75,40
+22,c2,AB,nbrvote,0.8,40
+33,orig,A,Opus 4.8,0.65,40
+33,orig,A,logreg,0.2,40
+33,orig,A,nbrvote,0.675,40
+33,orig,B,Opus 4.8,0.7,40
+33,orig,B,logreg,0.8,40
+33,orig,B,nbrvote,0.725,40
+33,orig,AB,Opus 4.8,0.8,40
+33,orig,AB,logreg,0.725,40
+33,orig,AB,nbrvote,0.7,40
+33,c0,A,Opus 4.8,0.625,40
+33,c0,A,logreg,0.5,40
+33,c0,A,nbrvote,0.625,40
+33,c0,B,Opus 4.8,0.775,40
+33,c0,B,logreg,0.7,40
+33,c0,B,nbrvote,0.75,40
+33,c0,AB,Opus 4.8,0.875,40
+33,c0,AB,logreg,0.7,40
+33,c0,AB,nbrvote,0.725,40
+33,c1,A,Opus 4.8,0.625,40
+33,c1,A,logreg,0.35,40
+33,c1,A,nbrvote,0.6,40
+33,c1,B,Opus 4.8,0.825,40
+33,c1,B,logreg,0.825,40
+33,c1,B,nbrvote,0.775,40
+33,c1,AB,Opus 4.8,0.825,40
+33,c1,AB,logreg,0.7250000000000001,40
+33,c1,AB,nbrvote,0.725,40
+33,c2,A,Opus 4.8,0.525,40
+33,c2,A,logreg,0.5,40
+33,c2,A,nbrvote,0.65,40
+33,c2,B,Opus 4.8,0.825,40
+33,c2,B,logreg,0.675,40
+33,c2,B,nbrvote,0.85,40
+33,c2,AB,Opus 4.8,0.925,40
+33,c2,AB,logreg,0.625,40
+33,c2,AB,nbrvote,0.8,40
+44,orig,A,Opus 4.8,0.45,40
+44,orig,A,logreg,0.5499999999999999,40
+44,orig,A,nbrvote,0.47500000000000003,40
+44,orig,B,Opus 4.8,0.825,40
+44,orig,B,logreg,0.775,40
+44,orig,B,nbrvote,0.775,40
+44,orig,AB,Opus 4.8,0.8500000000000001,40
+44,orig,AB,logreg,0.7,40
+44,orig,AB,nbrvote,0.7,40
+44,c0,A,Opus 4.8,0.47500000000000003,40
+44,c0,A,logreg,0.44999999999999996,40
+44,c0,A,nbrvote,0.475,40
+44,c0,B,Opus 4.8,0.875,40
+44,c0,B,logreg,0.75,40
+44,c0,B,nbrvote,0.825,40
+44,c0,AB,Opus 4.8,0.875,40
+44,c0,AB,logreg,0.75,40
+44,c0,AB,nbrvote,0.8,40
+44,c1,A,Opus 4.8,0.675,40
+44,c1,A,logreg,0.55,40
+44,c1,A,nbrvote,0.75,40
+44,c1,B,Opus 4.8,0.85,40
+44,c1,B,logreg,0.825,40
+44,c1,B,nbrvote,0.8,40
+44,c1,AB,Opus 4.8,0.9,40
+44,c1,AB,logreg,0.875,40
+44,c1,AB,nbrvote,0.875,40
+44,c2,A,Opus 4.8,0.625,40
+44,c2,A,logreg,0.5,40
+44,c2,A,nbrvote,0.65,40
+44,c2,B,Opus 4.8,0.8,40
+44,c2,B,logreg,0.875,40
+44,c2,B,nbrvote,0.75,40
+44,c2,AB,Opus 4.8,0.9,40
+44,c2,AB,logreg,0.8,40
+44,c2,AB,nbrvote,0.825,40
+55,orig,A,Opus 4.8,0.5499999999999999,40
+55,orig,A,logreg,0.55,40
+55,orig,A,nbrvote,0.575,40
+55,orig,B,Opus 4.8,0.875,40
+55,orig,B,logreg,0.775,40
+55,orig,B,nbrvote,0.775,40
+55,orig,AB,Opus 4.8,0.8500000000000001,40
+55,orig,AB,logreg,0.625,40
+55,orig,AB,nbrvote,0.75,40
+55,c0,A,Opus 4.8,0.675,40
+55,c0,A,logreg,0.75,40
+55,c0,A,nbrvote,0.675,40
+55,c0,B,Opus 4.8,0.775,40
+55,c0,B,logreg,0.8,40
+55,c0,B,nbrvote,0.7,40
+55,c0,AB,Opus 4.8,0.825,40
+55,c0,AB,logreg,0.8,40
+55,c0,AB,nbrvote,0.825,40
+55,c1,A,Opus 4.8,0.65,40
+55,c1,A,logreg,0.675,40
+55,c1,A,nbrvote,0.5750000000000001,40
+55,c1,B,Opus 4.8,0.9,40
+55,c1,B,logreg,0.8250000000000001,40
+55,c1,B,nbrvote,0.825,40
+55,c1,AB,Opus 4.8,0.95,40
+55,c1,AB,logreg,0.8,40
+55,c1,AB,nbrvote,0.775,40
+55,c2,A,Opus 4.8,0.55,40
+55,c2,A,logreg,0.625,40
+55,c2,A,nbrvote,0.6,40
+55,c2,B,Opus 4.8,0.8,40
+55,c2,B,logreg,0.8,40
+55,c2,B,nbrvote,0.7,40
+55,c2,AB,Opus 4.8,0.8250000000000001,40
+55,c2,AB,logreg,0.775,40
+55,c2,AB,nbrvote,0.75,40

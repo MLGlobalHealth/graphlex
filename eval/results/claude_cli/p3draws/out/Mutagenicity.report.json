@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_Mutagenicity_s11",
+  "identical_to_committed": false,
+  "chars": 211698,
+  "secs": 159,
+  "lr": 0.606516290726817,
+  "lr_comp": 0.6566416040100251
+ },
+ {
+  "id": "p3_Mutagenicity_s22",
+  "identical_to_committed": false,
+  "chars": 200928,
+  "secs": 52,
+  "lr": 0.5521978021978022,
+  "lr_comp": 0.45879120879120877
+ },
+ {
+  "id": "p3_Mutagenicity_s33",
+  "identical_to_committed": false,
+  "chars": 203116,
+  "secs": 79,
+  "lr": 0.5521978021978022,
+  "lr_comp": 0.5851648351648352
+ },
+ {
+  "id": "p3_Mutagenicity_s44",
+  "identical_to_committed": null,
+  "chars": 202408,
+  "secs": 164,
+  "lr": 0.7180451127819549,
+  "lr_comp": 0.6892230576441103
+ },
+ {
+  "id": "p3_Mutagenicity_s55",
+  "identical_to_committed": null,
+  "chars": 197271,
+  "secs": 44,
+  "lr": 0.48849104859335035,
+  "lr_comp": 0.48849104859335035
+ },
+ {
+  "id": "p3_Mutagenicity_s66",
+  "identical_to_committed": null,
+  "chars": 208189,
+  "secs": 81,
+  "lr": 0.5104166666666667,
+  "lr_comp": 0.5104166666666667
+ },
+ {
+  "id": "p3_Mutagenicity_s77",
+  "identical_to_committed": null,
+  "chars": 219469,
+  "secs": 204,
+  "lr": 0.6303258145363408,
+  "lr_comp": 0.5852130325814536
+ },
+ {
+  "id": "p3_Mutagenicity_s88",
+  "identical_to_committed": null,
+  "chars": 205451,
+  "secs": 58,
+  "lr": 0.6624040920716112,
+  "lr_comp": 0.5895140664961637
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_Peking_1_s11",
+  "identical_to_committed": true,
+  "chars": 45580,
+  "secs": 78,
+  "lr": 0.52,
+  "lr_comp": 0.52
+ },
+ {
+  "id": "p3_Peking_1_s22",
+  "identical_to_committed": true,
+  "chars": 45571,
+  "secs": 70,
+  "lr": 0.5733333333333333,
+  "lr_comp": 0.5733333333333333
+ },
+ {
+  "id": "p3_Peking_1_s33",
+  "identical_to_committed": true,
+  "chars": 45579,
+  "secs": 37,
+  "lr": 0.6040100250626567,
+  "lr_comp": 0.6040100250626567
+ },
+ {
+  "id": "p3_Peking_1_s44",
+  "identical_to_committed": null,
+  "chars": 45540,
+  "secs": 51,
+  "lr": 0.4724310776942356,
+  "lr_comp": 0.4724310776942356
+ },
+ {
+  "id": "p3_Peking_1_s55",
+  "identical_to_committed": null,
+  "chars": 45542,
+  "secs": 72,
+  "lr": 0.2698209718670077,
+  "lr_comp": 0.2698209718670077
+ },
+ {
+  "id": "p3_Peking_1_s66",
+  "identical_to_committed": null,
+  "chars": 45581,
+  "secs": 51,
+  "lr": 0.4772727272727273,
+  "lr_comp": 0.4772727272727273
+ },
+ {
+  "id": "p3_Peking_1_s77",
+  "identical_to_committed": null,
+  "chars": 45568,
+  "secs": 43,
+  "lr": 0.4595959595959596,
+  "lr_comp": 0.4595959595959596
+ },
+ {
+  "id": "p3_Peking_1_s88",
+  "identical_to_committed": null,
+  "chars": 45558,
+  "secs": 133,
+  "lr": 0.5208333333333333,
+  "lr_comp": 0.5208333333333333
+ }
+]

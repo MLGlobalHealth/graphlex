@@ -41,7 +41,7 @@ def llm(man,d,prefix,c,s,fld):
     return out or None
 mJ=json.load(open(f'{R}/manifest.json')); mJp=json.load(open(f'{H}/position_and_reasoning/prompts_pos/manifest.json'))
 mM=json.load(open(f'{C}/hetnode/manifest.json')); mMp=json.load(open(f'{C}/hetnode/prompts_pos/manifest.json'))
-print('stats manifests agree on Jess draws:',all(mM[k]==mJ[k] for k in mJ),'| position manifests agree:',all(mMp[k]==mJp[k] for k in mJp))
+print('stats manifests agree on the co-author draws:',all(mM[k]==mJ[k] for k in mJ),'| position manifests agree:',all(mMp[k]==mJp[k] for k in mJp))
 T=f'{C}/runs/claude-opus-4-8_effort-low_thinkoff'; DS=f'{C}/runs/claude-opus-4-8_defaultsys'
 def src(cfg,pre,c,s):
     if cfg=='off': return llm(mM if pre=='hnode' else mMp,T,pre,c,s,'text')
@@ -59,7 +59,7 @@ def boot(rs,f,B=2000):
         o.append(f(x))
     o.sort();return f'{f(rs):+.3f} [{o[int(.025*B)]:+.3f},{o[int(.975*B)]:+.3f}]'
 allrows={}
-for cfg,title in [('off','Opus 4.8 thinking off (claude -p, no system prompt)'),('on','Opus 4.8 Jess settings (thinking on): her draws 11-33 + my draws 44,55')]:
+for cfg,title in [('off','Opus 4.8 thinking off (claude -p, no system prompt)'),('on','Opus 4.8 the co-author settings (thinking on): her draws 11-33 + my draws 44,55')]:
     print('\n=====',title)
     for c,name in [('A','PPI'),('B','pathways')]:
         rows=[]
@@ -85,8 +85,8 @@ for c in 'AB':
     if len(a)==len(b):
         for x,z in zip(a,b): x['off']=z['llm']; x['offpos']=z['llmpos']
         print(' ',c,'stats',boot(a,lambda x:sm(x,'llm')-sm(x,'off')),'| stats+pos',boot(a,lambda x:sm(x,'llmpos')-sm(x,'offpos')))
-# replication check of Jess's seed-11 part0 prompt
+# replication check of the co-author's seed-11 part0 prompt
 k='hnode_A_seed11_part0'; f=f'{DS}/{k}.json'
 if os.path.exists(f):
     mine={int(i):t.upper() for i,t in PAT.findall(json.load(open(f))['text'])}; hers={int(i):t.upper() for i,t in PAT.findall(json.load(open(f'{R}/answers_opus-4-8/{k}.json'))['result'])}
-    tr_=dict(map(tuple,mJ[k]['truth'])); print(f'\nrepeat of {k}: agree with Jess on {sum(mine.get(i)==hers.get(i) for i in tr_)}/{len(tr_)}; acc mine {np.mean([mine.get(i)==t for i,t in tr_.items()]):.2f} hers {np.mean([hers.get(i)==t for i,t in tr_.items()]):.2f}')
+    tr_=dict(map(tuple,mJ[k]['truth'])); print(f'\nrepeat of {k}: agree with the co-author on {sum(mine.get(i)==hers.get(i) for i in tr_)}/{len(tr_)}; acc mine {np.mean([mine.get(i)==t for i,t in tr_.items()]):.2f} hers {np.mean([hers.get(i)==t for i,t in tr_.items()]):.2f}')

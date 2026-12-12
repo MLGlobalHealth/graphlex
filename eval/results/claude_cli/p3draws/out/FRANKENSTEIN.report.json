@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_FRANKENSTEIN_s11",
+  "identical_to_committed": false,
+  "chars": 45371,
+  "secs": 110,
+  "lr": 0.5866666666666667,
+  "lr_comp": 0.5866666666666667
+ },
+ {
+  "id": "p3_FRANKENSTEIN_s22",
+  "identical_to_committed": false,
+  "chars": 45355,
+  "secs": 119,
+  "lr": 0.493734335839599,
+  "lr_comp": 0.493734335839599
+ },
+ {
+  "id": "p3_FRANKENSTEIN_s33",
+  "identical_to_committed": false,
+  "chars": 45331,
+  "secs": 99,
+  "lr": 0.7474747474747474,
+  "lr_comp": 0.7474747474747474
+ },
+ {
+  "id": "p3_FRANKENSTEIN_s44",
+  "identical_to_committed": null,
+  "chars": 45343,
+  "secs": 42,
+  "lr": 0.5202020202020202,
+  "lr_comp": 0.5202020202020202
+ },
+ {
+  "id": "p3_FRANKENSTEIN_s55",
+  "identical_to_committed": null,
+  "chars": 45345,
+  "secs": 69,
+  "lr": 0.601010101010101,
+  "lr_comp": 0.601010101010101
+ },
+ {
+  "id": "p3_FRANKENSTEIN_s66",
+  "identical_to_committed": null,
+  "chars": 45344,
+  "secs": 65,
+  "lr": 0.375,
+  "lr_comp": 0.375
+ },
+ {
+  "id": "p3_FRANKENSTEIN_s77",
+  "identical_to_committed": null,
+  "chars": 45357,
+  "secs": 75,
+  "lr": 0.5802005012531328,
+  "lr_comp": 0.5802005012531328
+ },
+ {
+  "id": "p3_FRANKENSTEIN_s88",
+  "identical_to_committed": null,
+  "chars": 45347,
+  "secs": 128,
+  "lr": 0.6458333333333334,
+  "lr_comp": 0.6458333333333334
+ }
+]

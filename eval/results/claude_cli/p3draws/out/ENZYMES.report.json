@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_ENZYMES_s11",
+  "identical_to_committed": false,
+  "chars": 314635,
+  "secs": 221,
+  "lr": 0.3581529581529581,
+  "lr_comp": 0.3819624819624819
+ },
+ {
+  "id": "p3_ENZYMES_s22",
+  "identical_to_committed": false,
+  "chars": 328408,
+  "secs": 282,
+  "lr": 0.15436507936507937,
+  "lr_comp": 0.20595238095238097
+ },
+ {
+  "id": "p3_ENZYMES_s33",
+  "identical_to_committed": false,
+  "chars": 316191,
+  "secs": 219,
+  "lr": 0.2125,
+  "lr_comp": 0.3259259259259259
+ },
+ {
+  "id": "p3_ENZYMES_s44",
+  "identical_to_committed": null,
+  "chars": 309219,
+  "secs": 222,
+  "lr": 0.17956349206349206,
+  "lr_comp": 0.13789682539682538
+ },
+ {
+  "id": "p3_ENZYMES_s55",
+  "identical_to_committed": null,
+  "chars": 311985,
+  "secs": 155,
+  "lr": 0.08928571428571429,
+  "lr_comp": 0.16071428571428573
+ },
+ {
+  "id": "p3_ENZYMES_s66",
+  "identical_to_committed": null,
+  "chars": 303895,
+  "secs": 207,
+  "lr": 0.2968253968253968,
+  "lr_comp": 0.33015873015873015
+ },
+ {
+  "id": "p3_ENZYMES_s77",
+  "identical_to_committed": null,
+  "chars": 312092,
+  "secs": 294,
+  "lr": 0.2517857142857143,
+  "lr_comp": 0.2422619047619047
+ },
+ {
+  "id": "p3_ENZYMES_s88",
+  "identical_to_committed": null,
+  "chars": 309726,
+  "secs": 117,
+  "lr": 0.1111111111111111,
+  "lr_comp": 0.13194444444444445
+ }
+]

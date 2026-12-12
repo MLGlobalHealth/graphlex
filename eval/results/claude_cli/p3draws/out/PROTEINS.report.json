@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_PROTEINS_s11",
+  "identical_to_committed": false,
+  "chars": 225776,
+  "secs": 80,
+  "lr": 0.6253561253561254,
+  "lr_comp": 0.6638176638176638
+ },
+ {
+  "id": "p3_PROTEINS_s22",
+  "identical_to_committed": false,
+  "chars": 231418,
+  "secs": 76,
+  "lr": 0.6666666666666667,
+  "lr_comp": 0.6309523809523809
+ },
+ {
+  "id": "p3_PROTEINS_s33",
+  "identical_to_committed": false,
+  "chars": 242041,
+  "secs": 37,
+  "lr": 0.396011396011396,
+  "lr_comp": 0.43732193732193736
+ },
+ {
+  "id": "p3_PROTEINS_s44",
+  "identical_to_committed": null,
+  "chars": 243251,
+  "secs": 46,
+  "lr": 0.71875,
+  "lr_comp": 0.6875
+ },
+ {
+  "id": "p3_PROTEINS_s55",
+  "identical_to_committed": null,
+  "chars": 231891,
+  "secs": 45,
+  "lr": 0.7575757575757576,
+  "lr_comp": 0.7575757575757576
+ },
+ {
+  "id": "p3_PROTEINS_s66",
+  "identical_to_committed": null,
+  "chars": 236124,
+  "secs": 99,
+  "lr": 0.7083333333333333,
+  "lr_comp": 0.7395833333333333
+ },
+ {
+  "id": "p3_PROTEINS_s77",
+  "identical_to_committed": null,
+  "chars": 248932,
+  "secs": 52,
+  "lr": 0.6,
+  "lr_comp": 0.575
+ },
+ {
+  "id": "p3_PROTEINS_s88",
+  "identical_to_committed": null,
+  "chars": 198974,
+  "secs": 80,
+  "lr": 0.45268542199488493,
+  "lr_comp": 0.3785166240409207
+ }
+]

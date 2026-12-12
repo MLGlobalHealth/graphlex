@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_twitch_egos_s11",
+  "identical_to_committed": true,
+  "chars": 45623,
+  "secs": 139,
+  "lr": 0.7348484848484849,
+  "lr_comp": 0.7348484848484849
+ },
+ {
+  "id": "p3_twitch_egos_s22",
+  "identical_to_committed": true,
+  "chars": 45630,
+  "secs": 63,
+  "lr": 0.5375939849624061,
+  "lr_comp": 0.5375939849624061
+ },
+ {
+  "id": "p3_twitch_egos_s33",
+  "identical_to_committed": true,
+  "chars": 45675,
+  "secs": 45,
+  "lr": 0.575,
+  "lr_comp": 0.575
+ },
+ {
+  "id": "p3_twitch_egos_s44",
+  "identical_to_committed": null,
+  "chars": 45626,
+  "secs": 58,
+  "lr": 0.5933503836317136,
+  "lr_comp": 0.5933503836317136
+ },
+ {
+  "id": "p3_twitch_egos_s55",
+  "identical_to_committed": null,
+  "chars": 45645,
+  "secs": 34,
+  "lr": 0.7967032967032968,
+  "lr_comp": 0.7967032967032968
+ },
+ {
+  "id": "p3_twitch_egos_s66",
+  "identical_to_committed": null,
+  "chars": 45639,
+  "secs": 45,
+  "lr": 0.3333333333333333,
+  "lr_comp": 0.3333333333333333
+ },
+ {
+  "id": "p3_twitch_egos_s77",
+  "identical_to_committed": null,
+  "chars": 45593,
+  "secs": 39,
+  "lr": 0.75,
+  "lr_comp": 0.75
+ },
+ {
+  "id": "p3_twitch_egos_s88",
+  "identical_to_committed": null,
+  "chars": 45646,
+  "secs": 61,
+  "lr": 0.5757575757575758,
+  "lr_comp": 0.5757575757575758
+ }
+]

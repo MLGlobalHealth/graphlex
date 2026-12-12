@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_IMDB-MULTI_s11",
+  "identical_to_committed": true,
+  "chars": 50106,
+  "secs": 157,
+  "lr": 0.22051282051282053,
+  "lr_comp": 0.22051282051282053
+ },
+ {
+  "id": "p3_IMDB-MULTI_s22",
+  "identical_to_committed": true,
+  "chars": 50082,
+  "secs": 73,
+  "lr": 0.524120759414877,
+  "lr_comp": 0.524120759414877
+ },
+ {
+  "id": "p3_IMDB-MULTI_s33",
+  "identical_to_committed": true,
+  "chars": 50097,
+  "secs": 37,
+  "lr": 0.5279720279720279,
+  "lr_comp": 0.5279720279720279
+ },
+ {
+  "id": "p3_IMDB-MULTI_s44",
+  "identical_to_committed": null,
+  "chars": 50096,
+  "secs": 37,
+  "lr": 0.4548708372237784,
+  "lr_comp": 0.4548708372237784
+ },
+ {
+  "id": "p3_IMDB-MULTI_s55",
+  "identical_to_committed": null,
+  "chars": 50102,
+  "secs": 90,
+  "lr": 0.3653679653679654,
+  "lr_comp": 0.3653679653679654
+ },
+ {
+  "id": "p3_IMDB-MULTI_s66",
+  "identical_to_committed": null,
+  "chars": 50103,
+  "secs": 26,
+  "lr": 0.44047619047619047,
+  "lr_comp": 0.44047619047619047
+ },
+ {
+  "id": "p3_IMDB-MULTI_s77",
+  "identical_to_committed": null,
+  "chars": 50089,
+  "secs": 41,
+  "lr": 0.41417797888386126,
+  "lr_comp": 0.41417797888386126
+ },
+ {
+  "id": "p3_IMDB-MULTI_s88",
+  "identical_to_committed": null,
+  "chars": 50133,
+  "secs": 124,
+  "lr": 0.2435185185185185,
+  "lr_comp": 0.2435185185185185
+ }
+]

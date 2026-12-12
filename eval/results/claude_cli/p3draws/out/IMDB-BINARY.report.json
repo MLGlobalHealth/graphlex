@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_IMDB-BINARY_s11",
+  "identical_to_committed": true,
+  "chars": 45707,
+  "secs": 165,
+  "lr": 0.4674185463659148,
+  "lr_comp": 0.4674185463659148
+ },
+ {
+  "id": "p3_IMDB-BINARY_s22",
+  "identical_to_committed": true,
+  "chars": 45707,
+  "secs": 36,
+  "lr": 0.65,
+  "lr_comp": 0.65
+ },
+ {
+  "id": "p3_IMDB-BINARY_s33",
+  "identical_to_committed": true,
+  "chars": 45693,
+  "secs": 47,
+  "lr": 0.525062656641604,
+  "lr_comp": 0.525062656641604
+ },
+ {
+  "id": "p3_IMDB-BINARY_s44",
+  "identical_to_committed": null,
+  "chars": 45721,
+  "secs": 33,
+  "lr": 0.375,
+  "lr_comp": 0.375
+ },
+ {
+  "id": "p3_IMDB-BINARY_s55",
+  "identical_to_committed": null,
+  "chars": 45704,
+  "secs": 89,
+  "lr": 0.5208333333333333,
+  "lr_comp": 0.5208333333333333
+ },
+ {
+  "id": "p3_IMDB-BINARY_s66",
+  "identical_to_committed": null,
+  "chars": 45690,
+  "secs": 42,
+  "lr": 0.5066666666666666,
+  "lr_comp": 0.5066666666666666
+ },
+ {
+  "id": "p3_IMDB-BINARY_s77",
+  "identical_to_committed": null,
+  "chars": 45700,
+  "secs": 40,
+  "lr": 0.34375,
+  "lr_comp": 0.34375
+ },
+ {
+  "id": "p3_IMDB-BINARY_s88",
+  "identical_to_committed": null,
+  "chars": 45692,
+  "secs": 140,
+  "lr": 0.5524296675191815,
+  "lr_comp": 0.5524296675191815
+ }
+]

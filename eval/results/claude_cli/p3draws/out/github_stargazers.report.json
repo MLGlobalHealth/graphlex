@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_github_stargazers_s11",
+  "identical_to_committed": true,
+  "chars": 45710,
+  "secs": 196,
+  "lr": 0.49404761904761907,
+  "lr_comp": 0.49404761904761907
+ },
+ {
+  "id": "p3_github_stargazers_s22",
+  "identical_to_committed": true,
+  "chars": 45694,
+  "secs": 122,
+  "lr": 0.592071611253197,
+  "lr_comp": 0.592071611253197
+ },
+ {
+  "id": "p3_github_stargazers_s33",
+  "identical_to_committed": true,
+  "chars": 45805,
+  "secs": 68,
+  "lr": 0.4987468671679198,
+  "lr_comp": 0.4987468671679198
+ },
+ {
+  "id": "p3_github_stargazers_s44",
+  "identical_to_committed": null,
+  "chars": 45619,
+  "secs": 52,
+  "lr": 0.5242966751918159,
+  "lr_comp": 0.5242966751918159
+ },
+ {
+  "id": "p3_github_stargazers_s55",
+  "identical_to_committed": null,
+  "chars": 45733,
+  "secs": 117,
+  "lr": 0.46464646464646464,
+  "lr_comp": 0.46464646464646464
+ },
+ {
+  "id": "p3_github_stargazers_s66",
+  "identical_to_committed": null,
+  "chars": 45547,
+  "secs": 98,
+  "lr": 0.4772727272727273,
+  "lr_comp": 0.4772727272727273
+ },
+ {
+  "id": "p3_github_stargazers_s77",
+  "identical_to_committed": null,
+  "chars": 45646,
+  "secs": 156,
+  "lr": 0.55,
+  "lr_comp": 0.55
+ },
+ {
+  "id": "p3_github_stargazers_s88",
+  "identical_to_committed": null,
+  "chars": 45819,
+  "secs": 96,
+  "lr": 0.5909090909090908,
+  "lr_comp": 0.5909090909090908
+ }
+]

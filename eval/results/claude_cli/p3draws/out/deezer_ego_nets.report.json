@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_deezer_ego_nets_s11",
+  "identical_to_committed": true,
+  "chars": 45557,
+  "secs": 208,
+  "lr": 0.5659340659340659,
+  "lr_comp": 0.5659340659340659
+ },
+ {
+  "id": "p3_deezer_ego_nets_s22",
+  "identical_to_committed": true,
+  "chars": 45541,
+  "secs": 144,
+  "lr": 0.56,
+  "lr_comp": 0.56
+ },
+ {
+  "id": "p3_deezer_ego_nets_s33",
+  "identical_to_committed": true,
+  "chars": 45527,
+  "secs": 83,
+  "lr": 0.5208333333333334,
+  "lr_comp": 0.5208333333333334
+ },
+ {
+  "id": "p3_deezer_ego_nets_s44",
+  "identical_to_committed": null,
+  "chars": 45555,
+  "secs": 21,
+  "lr": 0.5588972431077694,
+  "lr_comp": 0.5588972431077694
+ },
+ {
+  "id": "p3_deezer_ego_nets_s55",
+  "identical_to_committed": null,
+  "chars": 45532,
+  "secs": 102,
+  "lr": 0.6704260651629073,
+  "lr_comp": 0.6704260651629073
+ },
+ {
+  "id": "p3_deezer_ego_nets_s66",
+  "identical_to_committed": null,
+  "chars": 45561,
+  "secs": 100,
+  "lr": 0.5588972431077694,
+  "lr_comp": 0.5588972431077694
+ },
+ {
+  "id": "p3_deezer_ego_nets_s77",
+  "identical_to_committed": null,
+  "chars": 45555,
+  "secs": 166,
+  "lr": 0.42708333333333337,
+  "lr_comp": 0.42708333333333337
+ },
+ {
+  "id": "p3_deezer_ego_nets_s88",
+  "identical_to_committed": null,
+  "chars": 45573,
+  "secs": 52,
+  "lr": 0.5907928388746804,
+  "lr_comp": 0.5907928388746804
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "p3_Fingerprint_s11",
+  "identical_to_committed": false,
+  "chars": 83147,
+  "secs": 140,
+  "lr": 0.08333333333333334,
+  "lr_comp": 0.08333333333333334
+ },
+ {
+  "id": "p3_Fingerprint_s22",
+  "identical_to_committed": true,
+  "chars": 83152,
+  "secs": 115,
+  "lr": 0.3333333333333333,
+  "lr_comp": 0.3333333333333333
+ },
+ {
+  "id": "p3_Fingerprint_s33",
+  "identical_to_committed": true,
+  "chars": 83155,
+  "secs": 110,
+  "lr": 0.28273809523809523,
+  "lr_comp": 0.28273809523809523
+ },
+ {
+  "id": "p3_Fingerprint_s44",
+  "identical_to_committed": null,
+  "chars": 83134,
+  "secs": 41,
+  "lr": 0.3614163614163614,
+  "lr_comp": 0.3614163614163614
+ },
+ {
+  "id": "p3_Fingerprint_s55",
+  "identical_to_committed": null,
+  "chars": 83118,
+  "secs": 53,
+  "lr": 0.20107323232323232,
+  "lr_comp": 0.20107323232323232
+ },
+ {
+  "id": "p3_Fingerprint_s66",
+  "identical_to_committed": null,
+  "chars": 83137,
+  "secs": 60,
+  "lr": 0.02,
+  "lr_comp": 0.02
+ },
+ {
+  "id": "p3_Fingerprint_s77",
+  "identical_to_committed": null,
+  "chars": 83165,
+  "secs": 86,
+  "lr": 0.2611111111111111,
+  "lr_comp": 0.2611111111111111
+ },
+ {
+  "id": "p3_Fingerprint_s88",
+  "identical_to_committed": null,
+  "chars": 83169,
+  "secs": 60,
+  "lr": 0.22685185185185186,
+  "lr_comp": 0.22685185185185186
+ }
+]
