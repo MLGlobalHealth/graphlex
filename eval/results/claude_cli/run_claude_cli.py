@@ -17,6 +17,7 @@ DEFAULT_SYS = bool(os.environ.get("DEFAULT_SYS"))  # Claude Code default system 
 OUT = (f"runs/{MODEL}_defaultsys" if DEFAULT_SYS else f"runs/{MODEL}_effort-{EFFORT}" + ("_thinkoff" if THINK_OFF else "")); os.makedirs(OUT, exist_ok=True)
 stop = threading.Event()
 CAP = float(os.environ.get("WEEKLY_CAP", "1.01"))   # stop once 7-day utilisation reaches this fraction
+FIVE_CAP = float(os.environ.get("FIVE_HOUR_CAP", "1.01"))   # stop once 5-hour utilisation reaches this fraction
 util = {}
 def note_usage(e):
     w = (e.get("rate_limit_info") or {}).get("unifiedWindows") or {}
@@ -26,6 +27,8 @@ def note_usage(e):
         open("usage_latest.txt", "w").write(json.dumps(util))
         if util.get("seven_day", 0) >= CAP and not stop.is_set():
             stop.set(); print(f"WEEKLY_CAP reached: {util}", flush=True)
+        if util.get("five_hour", 0) >= FIVE_CAP and not stop.is_set():
+            stop.set(); print(f"FIVE_HOUR_CAP reached: {util}", flush=True)
 def one(r):
     out = f"{OUT}/{r['id']}.json"
     if stop.is_set() or (os.path.exists(out) and os.path.getsize(out) > 0): return
