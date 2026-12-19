@@ -1,0 +1,46 @@
+== Thinking on vs off, graph classification, seeds 44 and 55 (statistics-only prompts for the eight node-label datasets)
+  27 datasets        off 0.544  on 0.537  on-off -0.007 [-0.043, +0.028]
+  eight node-label   off 0.685  on 0.709  on-off +0.024 [-0.047, +0.099]
+  19 without labels  off 0.484  on 0.464  on-off -0.021 [-0.058, +0.016]
+  unanswered queries: on 0 off 0
+
+== 27 datasets, three draws: Opus 5.5 vs Opus 4.8 (thinking off) vs LR same input
+  AIDS               4.8 0.930  5.5 0.981  LR 0.871  label 
+  BZR                4.8 0.513  5.5 0.600  LR 0.590   
+  COLLAB             4.8 0.531  5.5 0.484  LR 0.543   
+  COLORS-3           4.8 0.116  5.5 0.068  LR 0.092   
+  COX2               4.8 0.455  5.5 0.594  LR 0.581  label 
+  Cuneiform          4.8 0.205  5.5 0.212  LR 0.152   
+  DBLP_v1            4.8 0.620  5.5 0.618  LR 0.592   
+  DHFR               4.8 0.486  5.5 0.572  LR 0.587   
+  FRANKENSTEIN       4.8 0.562  5.5   --   LR 0.609   
+  Fingerprint        4.8 0.119  5.5 0.110  LR 0.233   
+  IMDB-BINARY        4.8 0.577  5.5 0.575  LR 0.547   
+  IMDB-MULTI         4.8 0.453  5.5 0.394  LR 0.424   
+  KKI                4.8 0.471  5.5 0.443  LR 0.441   
+  Letter-high        4.8 0.196  5.5 0.252  LR 0.255   
+  MSRC_21            4.8 0.709  5.5 0.905  LR 0.735  label 
+  MSRC_9             4.8 0.831  5.5 0.895  LR 0.813  label 
+  MUTAG              4.8 0.730  5.5   --   LR 0.783  label unanswered 40
+  Mutagenicity       4.8 0.686  5.5   --   LR 0.567  label unanswered 40
+  NCI1               4.8 0.525  5.5   --   LR 0.431  label 
+  OHSU               4.8 0.497  5.5 0.489  LR 0.485   
+  PROTEINS           4.8 0.531  5.5 0.617  LR 0.577  label 
+  Peking_1           4.8 0.444  5.5 0.522  LR 0.566   
+  SYNTHETICnew       4.8 0.543  5.5 0.613  LR 0.581   
+  Synthie            4.8 0.497  5.5 0.441  LR 0.448   
+  deezer_ego_nets    4.8 0.524  5.5 0.608  LR 0.549   
+  github_stargazers  4.8 0.506  5.5 0.544  LR 0.528   
+  twitch_egos        4.8 0.638  5.5 0.480  LR 0.616   
+  Opus 5.5 stopped by safeguards (seeds): {'FRANKENSTEIN': ['33'], 'MUTAG': ['11', '22'], 'Mutagenicity': ['22'], 'NCI1': ['11', '33']}
+  all answered           n=23  4.8 0.495  5.5 0.522  LR 0.513  5.5-4.8 +0.027 [-0.014, +0.065]  5.5-LR +0.009 [-0.028, +0.042]  5.5>4.8 on 13, 5.5>LR on 14
+  answered, node-label   n= 5  4.8 0.691  5.5 0.799  LR 0.716  5.5-4.8 +0.107 [+0.048, +0.193]  5.5-LR +0.083 [+0.017, +0.147]  5.5>4.8 on 5, 5.5>LR on 5
+  answered, no labels    n=18  4.8 0.441  5.5 0.446  LR 0.457  5.5-4.8 +0.005 [-0.037, +0.038]  5.5-LR -0.012 [-0.054, +0.023]  5.5>4.8 on 8, 5.5>LR on 9
+
+== Hetionet joint analysis, 160 queries x five draws
+  4.8: unanswered 0, safeguard stops []
+  5.5: unanswered 0, safeguard stops []
+  4.8 neutral: unanswered 0, safeguard stops []
+  PPI             4.8 0.608  5.5 0.629  4.8 neutral 0.606  LR 0.544  vote 0.615 | 5.5-4.8 +0.021 [-0.001, +0.043] | neutral-original -0.001 [-0.016, +0.013]
+  Pathways        4.8 0.814  5.5 0.846  4.8 neutral 0.815  LR 0.779  vote 0.770 | 5.5-4.8 +0.032 [+0.015, +0.050] | neutral-original +0.001 [-0.011, +0.012]
+  PPI + pathways  4.8 0.863  5.5 0.885  4.8 neutral 0.865  LR 0.742  vote 0.779 | 5.5-4.8 +0.023 [+0.004, +0.041] | neutral-original +0.002 [-0.008, +0.013]
